@@ -3,7 +3,7 @@
 Projeto final da disciplina **MO810 - Feminismo de Dados** (Instituto de Computação, UNICAMP, 2026).
 
 * **Autoria:** Allison Serra, Diogo Carvalho e Ines Huamán
-* **Orientação:** Profa. Dra. Sandra Avila
+* **Docente:** Profa. Dra. Sandra Avila
 
 ## Conteúdo do repositório
 * [`1_preprocessamento.ipynb`](1_preprocessamento.ipynb): auditoria da planilha original (197 variáveis e 413 estudantes), verificação de rastreabilidade do dicionário, tratamento de dados ausentes (`.`) e padronização de escalas.
