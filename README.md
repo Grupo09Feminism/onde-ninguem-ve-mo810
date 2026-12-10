@@ -65,16 +65,16 @@ Usamos a base pública depositada no **REDU/UNICAMP** (`doi:10.25824/REDU/4SRLIE
 
 ## Estrutura do repositório
 
-O repositório está organizado em duas etapas sequenciais — primeiro a auditoria e limpeza, depois os cruzamentos interseccionais — acompanhadas do dicionário reconstruído e das figuras da apresentação:
+O repositório está organizado em duas etapas sequenciais, primeiro a auditoria e limpeza, depois os cruzamentos interseccionais — acompanhadas do dicionário reconstruído e das figuras da apresentação:
 
 ```text
 onde-ninguem-ve-mo810/
 │
-├── 1_preprocessamento.ipynb           # Etapa 1: auditoria das 197 colunas, dados ausentes ('.') e limpeza
-├── 2_analiseInterseccional.ipynb      # Etapa 2: testes estatísticos e gráficos (Venn, dumbbell, heatmaps)
-├── Diccionario_preguntas_Tabela.xlsx  # Dicionário de variáveis reconstruído para as 197 colunas
+├── 1_preprocessamento.ipynb           #Etapa 1: auditoria das 197 colunas, dados ausentes ('.') e limpeza
+├── 2_analiseInterseccional.ipynb      #Etapa 2: testes e gráficos (Venn, dumbbell, heatmaps)
+├── Diccionario_preguntas_Tabela.xlsx  #Dicionário de variáveis reconstruído para as 197 colunas
 │
-├── figuras/                           # Imagens exportadas usadas no relatório e neste README
+├── figuras/                           #Imagens exportadas usadas no relatório e neste README
 │   └── venn_papeis_bullying.png
 │
-└── README.md                          # Documentação geral do projeto
+└── README.md                          #Documentação geral do projeto
